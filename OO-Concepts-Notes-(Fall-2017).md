@@ -129,6 +129,25 @@ What do you need to track of?
 What functions are needed?
 
 
+Interface invariants: 
+// documents stable conditions for the use of class 
+// only public interface, the public face of the class 
+// informs application programmer of constraints 
+// to promote consistent use 
+// about servies supported 
+// describe restricts of use of object 
+// describe pre-conditions that apply to all public functions 
+
+Implementation invariants: 
+// document internal design decisions
+// internal, for software maintenance
+// identifies design constraints 
+// for software maintenance 
+// about design specifications, describe design choices 
+// describe legal values of data fields 
+// define relationships b/w fields 
+
+
 ---------------------------------------------------------------------------------------------------------------------------
 WEEK 3 
 
