@@ -150,5 +150,118 @@ Implementation invariants:
 
 ---------------------------------------------------------------------------------------------------------------------------
 WEEK 3 
+### Program Memory
+* Data segment: Run-time stack - static allocation 
+   * Holds activation records associated with function calls 
+   * Main() is a function 
+   * Efficient but rigid! 
+* Data segment: Heap - Dynamic allocation 
+  * Memory for run- time allocations
+  * Less efficient, more flexible 
+
+
+### Heap memory: 
+* Flexible memory allocation
+   * size and frequency of allocation may vary from run to run (Ex: different array sizes) 
+   * supports allocation dependent on environment factors
+* Run-time overheat (--> performance hit) 
+   * Explicit allocation 
+       * may slow down if the heap is fragmented 
+       * may be rejected if free blocks of heap memory too small 
+   * Explicit deallocation 
+      * C++ model, programmer responsible for releasing memory 
+   * Implicit deallocation 
+
+
+* List 
+List.h (header) 
+#ifndef LIST_H
+#define LIST_H
+
+const int CAPACITY = 10; 
+
+class List {
+public: 
+   List(); 
+   bool insert(int); 
+   int getElement() const; 
+private: 
+   int size;     // num of elements in the list 
+   int capacity; 
+   int array[CAPACITY]; 
+};
+
+
+list.cpp (implementation) 
+#include "List.h"
+
+List::List() {
+   size = 0; 
+} 
+
+bool List:: insert (int el)  {
+   if (size < CAPACITY) {    // defensive // pbc: get rid of this check and have isFull function 
+      array[size] = el;
+      size++;
+      return true;  
+   }   
+   return false; 
+} 
+
+int List::getElement(int index) const {
+   return array[index];
+}
+
+
+* Pointer
+   * MyType* ptr = new MyType;  // MyType object allocated 
+   * delete ptr                  // MyType object deallocated 
+   * ptr = 0;                    // ptr points to null and programmer must reset pointer 
+
+#include <iostream> 
+using namespace std; 
+
+int main()  {
+   int x; 
+   x = 5; 
+   cout << &x << endl;      // give us address of x variable 
+
+   int * ptr = null ptr;    // adress 0 
+   ptr = &x; 
+   cout << ptr << endl;     // prints the same as above 
+
+   // dynamically allocate on the heap (need the new keyword) 
+   ptr = new int;   
+   *ptr = x;                // deference the pointer, reassigned ptr to a new space in the heap 
+   cout << ptr << endl;     // a new address 
+   cout << *ptr << endl;    // prints 5 
+
+   // deallocation with the delete keyword 
+   // you only use the delete keyword after you use the new keyword 
+   delete ptr; 
+
+   // null it out 
+   ptr = nullptr;    // or you can set it equal to zero 
+
+   // dynamically allocate an array on the heap
+   ptr = new int[5];    // creates 20 bytes of memory on the heap
+
+   ptr[0] = 4;   // can use pointer to add stuff to the array 
+   cout << ptr << endl;     // pointer is at the same address as one above because pointer lives on the stack 
+   cout << *ptr << endl;     
+
+}
+
+
+* Destructor, and suppressing things
+   Destructor is no ever explicitly called, it is used when the object goes out of scope 
+public: 
+   ~List(); 
+private: 
+   List(const List&);             // copy ctor
+   List& operator= (const List&); // overload = operator 
+* 
+
+
 
 
