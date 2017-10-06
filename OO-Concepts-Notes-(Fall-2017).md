@@ -260,7 +260,29 @@ public:
 private: 
    List(const List&);             // copy ctor
    List& operator= (const List&); // overload = operator 
-* 
+
+
+* Types of relationships 
+   * None
+   * Uses-a
+   * Has-a
+   * Holds-a
+   * Is-a
+   * Is-implemented-as-a 
+   * As-a
+
+
+* Containment (holds-a)
+   * little or no dependency 
+
+* composition (has-a)
+   * essential component -> type dependency 
+
+* inheritance (is-a)
+   * subtype alters of augments inherited behavior 
+
+* Has-a, Holds-a
+
 
 
 
