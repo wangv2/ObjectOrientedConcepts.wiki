@@ -286,12 +286,12 @@ private:
 
 ------------------------------------------------------------------------------------------------------------------
 WEEK 5 - 19 October 2017
-* 
-* 
-* 
-* 
-* 
-* 
+### Midterm notes
+* Notes under modulus week 5
+* code snippets and be asked "what is happening?"
+* Why is this a violation of encapsulation? What is the cardinality and ownership?
+
+* There is some type of code snippet, and you interpret relationship, memory, or some type of concept (info hiding, thinking of the hidden example )
 
 
 
