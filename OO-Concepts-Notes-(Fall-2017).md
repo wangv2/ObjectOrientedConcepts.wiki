@@ -294,7 +294,70 @@ WEEK 5 - 19 October 2017
 * There is some type of code snippet, and you interpret relationship, memory, or some type of concept (info hiding, thinking of the hidden example )
 
 
+------------------------------------------------------------------------------------------------------------------
+WEEK 7 - 2 November 2017
 
+
+### Software design lecture 
+* Decisions are likely to change 
+  * Meaning you will most likely have to do multiple iterations 
+  * Identify hard design parts 
+
+* Sftware design ppt, Slide 18
+  * The first composed ctor is maybe a has-a
+  * The second composed ctor is maybe a holds-a
+
+* Design rules
+  * keep it simple stupid
+  * Design external before internal (interface before implementation) 
+
+* Design == choice
+  * PRIORITIES: efficiency, usability, maintainability, security
+  * Usability - Costco layout as a treasure map
+  * Maintainability - is it going to change a lot? or is it going to be stable?
+      * Maintainability is huge!
+      * Things are likely to change!
+
+
+### Inheritance lecture
+* Type extension ("pure"), code reuse ("impure")
+
+* A lot times, you will not be starting from scratch. Mostly likely you will be working with legacy code and things will not be written well/backwards (with no standards) 
+
+* What is defined in the parent SHOULD be less than or equal to what is defined in the child - for good practice
+
+* If the child cannot stand in for the parent, then you should question the use of inheritance, or not have a relationship between them at all
+
+* Type Entension
+  * Pure form of inheritance
+  * IS-A relationship
+  * Parent type not compromised 
+  * Child class retains all properties of parent class
+  * Child class adds attributes and/or methods
+
+* Code Reuse
+  * Impure from of inheritance 
+  * Does not completely support IS-A relationship
+  * Child class inherits all from parent class BUT
+    * redefines or limits properties
+    * overrides or redefines inherited behavior
+    * suppresses all or part of parent interface 
+
+* Subclass vs. subtype
+  * A uses a subclass of B asserts that A if formed using inheritance
+  * A is a subtype of B asserts that A preserves all functionality of B
+
+## Applications of inheritance (The good and the bad) 
+* Specialization: Ducks that have different quacks
+* Specification: Priority Queue and queue 
+* Construction: child makes use of parent behavior but is not a subtype of parent - bad practice! 
+  * Just because two classes need to do the same things, doesn't mean that one should be inherited 
+* Generalization: Child provides more functionality, but does not override - bad practice!  
+* Extension: Child provides more functionality, but does change inherited behavior 
+* Limitation: Child restricts some parts of the parent - bad practice! 
+* Variance: A knight can be a ninja and a ninja can be a knight - bad practice! 
+  * The idea of parent and child is irrelevant 
+* Combination: Multiple inheritance 
 
 
 
