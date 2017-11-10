@@ -148,7 +148,7 @@ Implementation invariants:
 // define relationships b/w fields 
 
 
----------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
 WEEK 3 
 ### Program Memory
 * Data segment: Run-time stack - static allocation 
@@ -360,4 +360,27 @@ WEEK 7 - 2 November 2017
 * Combination: Multiple inheritance 
 
 
+------------------------------------------------------------------------------------------------------------------
+WEEK 8
+9 November 2017
 
+* In inheritance: children can stand in for the parent 
+
+* Virtual 
+  * functions that is going to be implemented in the child class 
+  * pure virtual function 
+  * virtual void fun() = 0; <-- the zero means that it is a pure abstract function and implementation is not happening in parent, but in child
+  * Base abstract class is abstract, and it's methods can only be called through it's child that implements the bases' virtual functions
+  * An abstract class is true when it has a least one virtual function whether it is private or public
+
+* Specification 
+  * no implementation to implementation 
+* Specialization 
+  * implementation to implementation 
+* Generalization 
+  * 
+* Extension 
+  * 
+
+* Polymorphism
+  * You can do polymorphism when the child can stand in for the parent
