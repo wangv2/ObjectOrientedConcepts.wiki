@@ -375,6 +375,7 @@ WEEK 8
 
 * Specification 
   * no implementation to implementation 
+  * abstract virtualization 
 * Specialization 
   * implementation to implementation 
 * Generalization 
