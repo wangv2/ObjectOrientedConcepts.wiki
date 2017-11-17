@@ -385,3 +385,30 @@ WEEK 8
 
 * Polymorphism
   * You can do polymorphism when the child can stand in for the parent
+
+------------------------------------------------------------------------------------------------------------------
+WEEK 9
+16 November 2017
+JAVA - LAND!
+
+* In java, everything is DYNAMIC by default (no option for static binding) 
+* If you have at least one abstract function in Java, then it is an abstract class
+* You cannot make an instance of a class that is abstract
+* "final" means it cannot be overridden - this will cause an error 
+  * final void fun() { S.O.P("base is called"); }
+*  You either in "abstract" or you need implementation 
+* "Interface" keyword used to create an interface (headers only, no implementation)
+  * versus is C++, you just create a class and set all function headers to = 0; 
+  * "I implement... "
+* "Abstract" classes means that there is at least one class that does not have implementation
+  * "I extend... "
+* "super" is a keyword that means you are calling the parent
+  * can be used to call the constructor
+  * as the object that is calling a function 
+*
+*
+*
+*
+
+
+
