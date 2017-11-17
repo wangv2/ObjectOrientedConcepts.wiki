@@ -405,7 +405,7 @@ JAVA - LAND!
 * "super" is a keyword that means you are calling the parent
   * can be used to call the constructor
   * as the object that is calling a function 
-*
+* "virtual" + pointer = dynamic binding 
 *
 *
 *
