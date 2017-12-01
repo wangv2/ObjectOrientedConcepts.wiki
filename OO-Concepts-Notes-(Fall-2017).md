@@ -406,6 +406,22 @@ JAVA - LAND!
   * can be used to call the constructor
   * as the object that is calling a function 
 * "virtual" + pointer = dynamic binding 
+
+------------------------------------------------------------------------------------------------------------------
+WEEK 10!!
+30 November 2017
+* implements Comparable - Java 
+  * You'll need to implement compareTo
+* Object is the superclass of all objects in Java 
+  * It is the root of the class hierarchy
+  * some of it's methods can be overridden: equals(Object obj), hashCode, toString  
+* Overriding equals in a class hierarchy 
+  * 
+* Testing - Unit testing 
+  * If it isn't there already then go to... properties > java build path > import the junit 4 library 
+  * Junit functions: assertSame, assertEquals, assertTrue, assertFalse
+  * try and catch to catch exceptions 
+  * fail() automatically fails a test 
 *
 *
 *
